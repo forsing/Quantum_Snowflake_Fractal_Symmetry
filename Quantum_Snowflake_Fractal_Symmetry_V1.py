@@ -51,9 +51,9 @@ np.random.seed(39)
 
 
 FILES = (
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_2994.csv"),
-    Path("/Users/4c/Desktop/GHQ/data/loto7_4744_k103_loto_plus_1750.csv"),
+    Path("/data/loto7_4744_k103.csv"),
+    Path("/data/loto7_4744_k103_loto_2994.csv"),
+    Path("/data/loto7_4744_k103_loto_plus_1750.csv"),
 )
 
 
@@ -3362,17 +3362,17 @@ Six Rotational Sectors | Exact Global MAP
 loto7_4744_k103.csv
 VALIDACIJA | NLL 16.54827273
 TEST       | NLL 16.54870740
-NEXT       | 01 04 05 08 11 27 38
+NEXT       | 01 x 05 y 11 z 38
 
 loto7_4744_k103_loto_2994.csv
 VALIDACIJA | NLL 16.54845051
 TEST       | NLL 16.54842410
-NEXT       | 02 05 08 13 14 26 27
+NEXT       | 02 x 08 y 14 z 27
 
 loto7_4744_k103_loto_plus_1750.csv
 VALIDACIJA | NLL 16.54779314
 TEST       | NLL 16.55199135
-NEXT       | 11 16 21 22 26 32 37
+NEXT       | 11 x 21 y 26 z 37
 
 ==================================================================
 """
